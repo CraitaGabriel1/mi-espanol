@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mi Español</title>
+<meta name="description" content="Învață spaniolă de la zero, ca într-un joc cu XP.">
+<meta name="theme-color" content="#17123a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mi Español">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero"><div class="wrap" style="padding-bottom:0">
+  <div class="brand"><svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b2fd1"/><stop offset="1" stop-color="#241d55"/></linearGradient></defs><rect width="100" height="100" rx="24" fill="url(#g)"/><text x="50" y="76" text-anchor="middle" font-family="Baloo 2,Arial Rounded MT Bold,Arial,sans-serif" font-weight="800" font-size="72" fill="#ffc23d">ñ</text><circle cx="80" cy="22" r="9" fill="#ff5c93"/></svg><span class="disp">Mi Español</span></div>
+  <div class="top">
+    <div class="badge" id="badge" style="--p:0"><div><span><b id="lvnum">1</b><small>nivel</small></span></div></div>
+    <div><div class="lvname disp" id="lvname">Principiante</div><div class="sub" id="lvsub">Spaniolă de la zero</div></div>
+    <div class="streak"><svg viewBox="0 0 24 24"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-4 2-5 0 2 1 3 2 3 0-4-1-6 1-9z" fill="#ff8a3d"/><path d="M12 12c1 2 3 3 3 5a3 3 0 0 1-6 0c0-1 1-2 1.5-2.5.2 1 .8 1.5 1.5 1.5 0-1.5-.5-2.5 0-4z" fill="#ffc23d"/></svg><b id="streak">0</b><span>zile la rând</span></div>
+  </div>
+  <div class="bar"><i id="barfill"></i><em id="bartxt">0 / 400 XP</em></div>
+  <div class="next"><span id="total">0 XP total</span><span id="nextlv">Următorul: Explorador</span></div>
+</div></header>
+
+<main class="wrap">
+  <section id="v-hoy"></section>
+  <section id="v-plan" hidden></section>
+  <section id="v-prog" hidden></section>
+  <section id="v-err" hidden>
+    <h2 style="font-size:28px;margin-top:18px">Jurnalul de greșeli</h2>
+    <p class="sub">Când greșești ceva (în conversație sau la test), scrie-l aici. Eu citesc jurnalul și îți fac exerciții speciale pentru greșelile care se repetă.</p>
+    <div class="card">
+      <label for="errIn" class="sub">Greșeala și forma corectă</label>
+      <textarea id="errIn" placeholder="ex: am zis „soy 25 años” → corect: „tengo 25 años”"></textarea>
+      <button class="btn" id="errAdd" style="margin-top:10px">Adaugă (+5 XP)</button>
+    </div>
+    <div class="card" id="errList"></div>
+  </section>
+  <div class="game" id="game" hidden><div class="ghead"><button id="gclose" aria-label="Închide">✕</button><b id="gtitle" class="disp"></b></div><div class="gbody" id="gbody"></div></div>
+  <p class="note" id="savenote">Progresul se salvează automat.</p>
+</main>
+
+<nav class="tabs" id="tabs">
+  <button data-v="hoy" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Azi</button>
+  <button data-v="plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 5l5-2 6 2 5-2v16l-5 2-6-2-5 2z"/><path d="M9 3v16M15 5v16"/></svg>Plan</button>
+  <button data-v="prog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 20V11M12 20V5M19 20v-6"/></svg>Progres</button>
+  <button data-v="err"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>Greșeli</button>
+</nav>
+
+<script>window.STANDALONE=true;</script>
+<script src="js/data/weeks.js"></script>
+<script src="js/data/lessons.js"></script>
+<script src="js/platform.js"></script>
+<script src="js/core.js"></script>
+<script src="js/lessons.js"></script>
+<script src="js/games.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
