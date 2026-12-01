@@ -19,7 +19,7 @@
 </head>
 <body>
 <header class="hero"><div class="wrap" style="padding-bottom:0">
-  <div class="brand"><svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b2fd1"/><stop offset="1" stop-color="#241d55"/></linearGradient></defs><rect width="100" height="100" rx="24" fill="url(#g)"/><text x="50" y="76" text-anchor="middle" font-family="Baloo 2,Arial Rounded MT Bold,Arial,sans-serif" font-weight="800" font-size="72" fill="#ffc23d">ñ</text><circle cx="80" cy="22" r="9" fill="#ff5c93"/></svg><span class="disp">Mi Español</span></div>
+  <div class="brand"><svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b2fd1"/><stop offset="1" stop-color="#241d55"/></linearGradient></defs><rect width="100" height="100" rx="24" fill="url(#g)"/><text x="50" y="76" text-anchor="middle" font-family="Baloo 2,Arial Rounded MT Bold,Arial,sans-serif" font-weight="800" font-size="72" fill="#ffc23d">ñ</text><circle cx="80" cy="22" r="9" fill="#ff5c93"/></svg><span class="disp">Mi Español <span id="hello" style="color:var(--mute);font-weight:600"></span></span></div>
   <div class="top">
     <div class="badge" id="badge" style="--p:0"><div><span><b id="lvnum">1</b><small>nivel</small></span></div></div>
     <div><div class="lvname disp" id="lvname">Principiante</div><div class="sub" id="lvsub">Spaniolă de la zero</div></div>
@@ -54,6 +54,8 @@
   <button data-v="err"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>Greșeli</button>
 </nav>
 
+<div id="login" class="login" hidden></div>
+
 <script>window.STANDALONE=true;</script>
 <script src="js/data/weeks.js"></script>
 <script src="js/data/lessons.js"></script>
@@ -61,6 +63,7 @@
 <script src="js/core.js"></script>
 <script src="js/lessons.js"></script>
 <script src="js/games.js"></script>
+<script src="js/auth.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

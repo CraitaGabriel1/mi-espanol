@@ -1,9 +1,9 @@
 /* Mi Español – funcționare offline. Schimbă VERSION când actualizezi fișierele. */
-const VERSION = "mi-espanol-v1";
+const VERSION = "mi-espanol-v2";
 const FILES = [
   "./", "index.html", "manifest.webmanifest", "css/style.css",
   "js/data/weeks.js", "js/data/lessons.js", "js/platform.js", "js/core.js",
-  "js/lessons.js", "js/games.js", "js/main.js",
+  "js/lessons.js", "js/games.js", "js/auth.js", "js/main.js",
   "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"
 ];
 self.addEventListener("install", e => {

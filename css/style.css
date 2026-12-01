@@ -145,3 +145,16 @@ textarea{width:100%;min-height:80px;border-radius:12px;border:2px solid var(--li
 .phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0 14px}.ph{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:8px;text-align:center}.ph b{display:block;font:800 16px "Baloo 2",sans-serif}.ph span{font-size:12px;color:var(--mute)}.ph.on{border-color:var(--xp)}.ph.on b{color:var(--xp)}.wk.past{opacity:.75}.wk.past .num{background:var(--done);color:var(--doneInk)}.wd{flex:none;font-size:13px;color:var(--mute);font-weight:800}.boss{font-size:11px;background:var(--pink);color:#fff;border-radius:6px;padding:1px 6px;vertical-align:3px}.wk .body p{margin:6px 0}
 
 .zero{background:linear-gradient(150deg,#5b2fd1,#2e2668);border:2px solid var(--xp);border-radius:20px;padding:16px;margin:8px 0 14px}.dots{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}.dots i{height:8px;border-radius:4px;background:#ffffff26}.dots i.d{background:var(--done)}.dots i.c{background:var(--xp)}.zl{cursor:pointer}
+
+/* Ecranul de login */
+.login{position:fixed;inset:0;z-index:20;background:linear-gradient(160deg,#3a1f8a,#17123a 70%);overflow-y:auto;padding:calc(env(safe-area-inset-top,0px) + 32px) max(16px,env(safe-area-inset-right,0px)) calc(32px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.lbox{max-width:420px;margin:0 auto}
+.lhead{text-align:center;margin-bottom:24px}.lhead svg{width:84px;height:84px}.lhead h1{font-size:36px;margin-top:8px}
+.lbox label{display:block;font-weight:800;margin:14px 0 6px}
+.lbox input{width:100%;min-height:52px;border-radius:14px;border:2px solid var(--line);background:#0d0a26;color:var(--ink);font:18px Nunito,sans-serif;padding:0 14px}
+.lbox input.pin{letter-spacing:.5em;font-size:24px;text-align:center}
+.lbox .btn{margin-top:14px;min-height:52px}
+.lerr{color:#ffb3cd;min-height:1.4em;margin:8px 0 0}
+.ulist{display:grid;gap:10px;margin-top:12px}
+.ubtn{display:flex;align-items:center;gap:12px;width:100%;min-height:64px;border-radius:16px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:800 18px Nunito,sans-serif;padding:8px 14px;cursor:pointer;text-align:left}
+.av{flex:none;width:44px;height:44px;border-radius:50%;background:var(--xp);color:#2a1600;display:grid;place-items:center;font:800 22px "Baloo 2",sans-serif}

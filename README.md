@@ -18,6 +18,7 @@ mi-espanol/
     ├── core.js             starea, XP, nivelurile, streak-ul, ecranele
     ├── lessons.js          logica lecțiilor de la zero
     ├── games.js            jocurile: ce ai reținut, joc de rol, dictare, quiz, cartonașe
+    ├── auth.js             conturile: login cu nume + PIN, mai mulți utilizatori pe un telefon
     └── main.js             pornirea, salvarea locală, setările, copia de siguranță
 ```
 
@@ -44,6 +45,10 @@ Pentru „Ce ai reținut?”, jocul de rol, quiz-ul și dictarea generată ai ne
 2. În aplicație: tabul **Progres** → **Setări** → lipește cheia → „Salvează cheia”.
 
 Cheia rămâne doar pe telefonul tău, dar oricine are telefonul tău deblocat o poate vedea. Nu folosi aplicația cu cheie pe un telefon străin.
+
+## Conturile
+
+La prima deschidere, fiecare își face un cont cu nume și PIN (4-6 cifre). Pe același telefon pot fi mai multe conturi, fiecare cu progresul lui. Contul există doar pe telefonul respectiv (nu e un cont online).
 
 ## Progresul
 
